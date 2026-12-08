@@ -117,7 +117,7 @@
       img.src = src;
       img.alt = `Beach near Villa Aura – photo ${i}`;
       img.loading = 'lazy';
-
+      img.onerror = () => { img.onerror = null; img.src = `assets/img/beach${i}.JPG`; };
       item.appendChild(img);
       grid.appendChild(item);
     }
